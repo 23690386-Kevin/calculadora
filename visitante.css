@@ -1,0 +1,171 @@
+/* local.css */
+
+/* Estilos generales para el cuerpo y contenedor */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    background-color: #f8f9fa; /* Color de fondo claro */
+}
+
+#contenedor {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Estilos para el encabezado (navbar) */
+header.navbar {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    background-color: #ffffff !important; /* Asegura el fondo blanco para el header */
+    border-bottom: 1px solid #e7e7e7;
+}
+
+/* Estilos para el logo dentro del header */
+#logo {
+    display: flex; /* Para alinear la imagen del logo y el texto del navbar-brand si es necesario */
+    align-items: center; /* Centra verticalmente */
+    margin-right: 1rem; /* Espacio a la derecha del logo */
+}
+
+#logo img {
+    max-width: 60px; /* Reduce el tamaño máximo del logo */
+    height: auto;
+    border-radius: 50%; /* Si quieres que el logo sea circular */
+    box-shadow: 0 0 5px rgba(0,0,0,0.1); /* Sombra suave para el logo */
+}
+
+/* Ajustes para el brand del navbar */
+.navbar-brand {
+    font-weight: bold;
+    color: #000080 !important; /* Azul oscuro para el texto del brand */
+}
+
+/* Estilos para los elementos del menú */
+.navbar-nav .nav-link {
+    color: #343a40 !important; /* Color oscuro para los enlaces del menú */
+    font-weight: 500;
+    margin-right: 0.5rem;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #000080 !important; /* Cambio de color al pasar el ratón */
+}
+
+/* Estilos para el eslogan/banner */
+#eslogan-banner {
+    background-color: #007bff; /* Un azul más vibrante para el banner */
+    color: white;
+    text-align: center;
+    padding: 0.75rem 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#eslogan-banner strong {
+    color: #ffff00; /* Amarillo para el nombre del club */
+}
+
+#eslogan-banner i {
+    font-size: 0.9em;
+}
+
+/* Contenido principal (aside y section) */
+#main-content {
+    display: flex;
+    flex-grow: 1;
+    flex-wrap: wrap; /* Permite que las columnas se envuelvan en pantallas pequeñas */
+}
+
+aside {
+    background-color: #f1f1f1; /* Fondo para la barra lateral */
+    border-right: 1px solid #e7e7e7;
+}
+
+aside .list-group-item {
+    background-color: transparent !important;
+    border: none;
+    padding-left: 0;
+}
+
+aside .list-group-item a {
+    color: #000080 !important; /* Azul oscuro para los enlaces de categorías */
+    font-weight: 500;
+    padding: 0.5rem 0;
+    display: block;
+}
+
+aside .list-group-item a:hover {
+    color: #0056b3 !important; /* Azul más oscuro al pasar el ratón */
+    text-decoration: underline;
+}
+
+
+section {
+    background-color: #ffffff;
+}
+
+/* Estilos para las tarjetas de producto */
+.card {
+    border: 1px solid #e0e0e0;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    margin-bottom: 1.5rem; /* Espacio entre tarjetas */
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.product-card-img {
+    object-fit: cover;
+    height: 300px; /* Ajustado ligeramente la altura para que las imágenes no sean tan grandes */
+    width: 100%;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.card-title {
+    font-weight: bold;
+    color: #000080;
+    margin-top: 0.75rem;
+}
+
+.card-text {
+    color: #dc3545; /* Rojo para el precio */
+    font-weight: bold;
+}
+
+.btn-success {
+    background-color: #28a745; /* Verde para el botón de añadir al carrito */
+    border-color: #28a745;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+}
+
+/* Estilos para el footer */
+footer {
+    background-color: #343a40; /* Fondo oscuro */
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+    margin-top: auto;
+    font-size: 0.9em;
+}
+
+footer a {
+    color: #17a2b8 !important; /* Azul claro para el enlace del correo */
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Medias queries para responsividad */
+@media (min-width: 992px) { /* Para pantallas grandes (lg y más) */
+    #main-content {
+        flex-direction: row; /* Vuelve a poner el aside y section en fila */
+    }
+}
